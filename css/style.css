@@ -85,6 +85,7 @@ img {
     padding: 8px 15px;
     font-size: 18px;
     border-radius: 20px;
+    cursor: pointer;
 }
 
 /* navbar */
@@ -127,22 +128,27 @@ nav {
 
 .nav_list {
     display: flex;
-    gap: 30px;
+    gap: 35px;
 }
 
 .nav_list li a {
     text-transform: uppercase;
     color: white;
     font-size: 18px;
+    font-family: "Inter", sans-serif;
 }
 
 .nav-btn-con li a {
     background-color: white;
-    padding: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
     color: black;
     border-radius: 15px;
     font-size: 18px;
     text-transform: uppercase;
+    font-family: "Inter", sans-serif;
 }
 
 /* banner */
@@ -277,6 +283,8 @@ nav {
     border-radius: 20px;
     font-family: "Inter", sans-serif;
     text-transform: uppercase;
+    background-color: white;
+    color: black;
 }
 
 /* sector */
@@ -314,15 +322,30 @@ nav {
 /* approach */
 
 .appro-section-top {
-    color: white;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 1px;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
+.appo-con-top {
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
 .appro-heading {
-    max-width: 700px;
-    text-align: center;
+    max-width: 900px;
+    /* text-align: center; */
+}
+
+.appro-heading .he-logo::before {
+    content: url('../images/Mask\ group.png');
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 8px;
 }
 
 .appro-section-top h2 span img {
@@ -392,7 +415,11 @@ nav {
 /* client */
 
 .client-top {
-    text-align: center;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .client-heading {
@@ -437,6 +464,7 @@ footer {
 
 .copyright a {
     color: white;
+    padding-top: 30px;
 }
 
 /* swiper js */
